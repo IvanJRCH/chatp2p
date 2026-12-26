@@ -21,7 +21,7 @@ export default defineConfig({
 				strict: true,
 			}),
 			    paths: {
-			      base: '/chatp2p'
+			      base: '/chatp2p' //
 			    }
 		})
 	]
