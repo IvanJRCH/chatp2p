@@ -19,7 +19,10 @@ export default defineConfig({
 				fallback: undefined,
 				precompress: false,
 				strict: true,
-			})
+			}),
+			    paths: {
+			      base: '/chatp2p'
+			    }
 		})
 	]
 });
